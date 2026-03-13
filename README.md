@@ -1,8 +1,6 @@
 
   # NAGAGUNO UI
-
-  This is a code bundle for NAGAGUNO UI. The original project is available at https://www.figma.com/design/ZWjN0HglwJZynhI2n64lBy/NAGAGUNO-UI.
-
+  
   ## Running the code
 
   Run `npm i` to install the dependencies.
